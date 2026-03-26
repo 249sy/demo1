@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver # PostgreSQL 驱动
+    url: jdbc:postgresql://localhost:5432/postgres # 数据库地址，默认端口5432，数据库名postgres
+    username: postgres # 你的PostgreSQL用户名（默认是postgres）
+    password: 15980877061sy # 你的PostgreSQL密码（pgAdmin里设置的密码）
